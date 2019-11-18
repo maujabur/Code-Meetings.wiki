@@ -1,7 +1,16 @@
-Welcome to the Code-Meetings wiki!<br>
-Projeto de compartilhamento de conhecimento sobre Processing
+# Welcome to the Code-Meetings wiki!<br>
+# Projeto de compartilhamento de conhecimento sobre Processing.<br>
+***
+## Encontro 18/11/2019<br>
+Implementações:<br>
+-movimentação<br>
+-reflexão<br>
+-colisão<br>
+-placar<br>
+-reinicio de ponto<br>
 
-encontro 18/11/2019
-Implementação de movimentação, reflexão, colisão, placar e reinicio de ponto.
-tarefas para o próximo encontro:
-fim de jogo
+tarefas para o próximo encontro:<br>
+-fim de jogo<br>
+
+***
+
