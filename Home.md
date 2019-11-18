@@ -1,15 +1,15 @@
 # Welcome to the Code-Meetings wiki!<br>
-# Projeto de compartilhamento de conhecimento sobre Processing.<br>
+## Projeto de compartilhamento de conhecimento sobre Processing.<br>
 ***
 ## Encontro 18/11/2019<br>
-Implementações:<br>
+### Implementações:<br>
 -movimentação<br>
 -reflexão<br>
 -colisão<br>
 -placar<br>
 -reinicio de ponto<br>
 
-tarefas para o próximo encontro:<br>
+### tarefas para o próximo encontro:<br>
 -fim de jogo<br>
 
 ***
