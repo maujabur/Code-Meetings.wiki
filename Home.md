@@ -20,6 +20,6 @@
 -implementação de função FOR<br>
 -experimentação com códigos<br>
 
-###tarefas para o próximo encontre a definir
+### tarefas para o próximo encontre a definir
 
 ***
