@@ -21,3 +21,5 @@
 -experimentação com códigos<br>
 
 ###tarefas para o próximo encontre a definir
+
+***
