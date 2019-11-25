@@ -13,7 +13,7 @@
 -fim de jogo<br>
 
 ***
-## Encontro 18/11/2019<br>
+## Encontro 25/11/2019<br>
 ### Implementações:<br>
 -revisão de vocabulário<br>
 -utilização de exemplo string art<br>
